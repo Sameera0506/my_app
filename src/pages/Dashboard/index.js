@@ -198,7 +198,7 @@ const Dashboard = () => {
           activity in one place.
         </p>
 
-        {/* Overview */}
+      
 
         <section
           className="overview-section"
@@ -219,8 +219,7 @@ const Dashboard = () => {
           </div>
         </section>
 
-        {/* Service Summary */}
-
+      
         <section
           className="summary-section"
           aria-label="Service summary"
@@ -255,9 +254,7 @@ const Dashboard = () => {
             </div>
           </div>
         </section>
-
-        {/* Share Referral */}
-
+       
         <section
           className="share-section"
           aria-label="Share referral"
@@ -304,8 +301,6 @@ const Dashboard = () => {
             </div>
           </div>
         </section>
-
-        {/* Referrals */}
 
         <section className="table-section">
           <h2>All referrals</h2>

@@ -42,7 +42,7 @@ const ReferralDetails = () => {
 
         let referral = null
 
-        // API may return a single object
+        
         if (
           parsedData.id &&
           String(parsedData.id) === String(id)
@@ -50,7 +50,7 @@ const ReferralDetails = () => {
           referral = parsedData
         }
 
-        // API may return referrals array
+     
         if (
           !referral &&
           Array.isArray(parsedData.referrals)
